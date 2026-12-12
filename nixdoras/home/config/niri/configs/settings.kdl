@@ -1,0 +1,53 @@
+prefer-no-csd
+
+input {
+    keyboard {
+        xkb {
+        }
+    }
+
+    touchpad {
+        tap
+    }
+
+    mouse {
+    }
+
+    trackpoint {
+    }
+
+    focus-follows-mouse max-scroll-amount="0%"
+}
+
+output "eDP-1" {
+    mode "1920x1080@60.001"
+    scale 1.0
+    transform "normal"
+    position x=1280 y=0
+    // variable-refresh-rate
+
+    hot-corners {
+        off
+    }
+}
+
+hotkey-overlay {
+    skip-at-startup
+}
+
+gestures {
+    hot-corners {
+        off
+        bottom-right
+        bottom-left
+        top-right
+        top-left
+    }
+}
+
+cursor {
+    xcursor-theme "GoogleDot-Black"
+    xcursor-size 10
+    hide-when-typing
+    hide-after-inactive-ms 4000
+}

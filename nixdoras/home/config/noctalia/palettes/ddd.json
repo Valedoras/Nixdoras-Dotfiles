@@ -1,0 +1,70 @@
+{
+  "dark": {
+    "mPrimary": "#B76478",
+    "mOnPrimary": "#000000",
+    "mSecondary": "#9D5667",
+    "mOnSecondary": "#000000",
+    "mTertiary": "#4E2B33",
+    "mOnTertiary": "#D2738A",
+    "mError": "#D2738A",
+    "mOnError": "#000000",
+    "mSurface": "#0D0708",
+    "mOnSurface": "#D2738A",
+    "mSurfaceVariant": "#271519",
+    "mOnSurfaceVariant": "#B76478",
+    "mOutline": "#76404D",
+    "mShadow": "#000000",
+    "mHover": "#4E2B33",
+    "mOnHover": "#D2738A",
+    "terminal": {
+      "background": "#0D0708",
+      "foreground": "#D2738A",
+      "cursor": "#D2738A",
+      "cursorText": "#000000",
+      "selectionBg": "#4E2B33",
+      "selectionFg": "#D2738A",
+      "normal": {
+        "black": "#271519", "red": "#D2738A", "green": "#9D5667", "yellow": "#B76478",
+        "blue": "#76404D", "magenta": "#9D5667", "cyan": "#B76478", "white": "#D2738A"
+      },
+      "bright": {
+        "black": "#76404D", "red": "#D2738A", "green": "#B76478", "yellow": "#D2738A",
+        "blue": "#9D5667", "magenta": "#B76478", "cyan": "#D2738A", "white": "#D2738A"
+      }
+    }
+  },
+  "light": {
+    "mPrimary": "#341C22",
+    "mOnPrimary": "#D2738A",
+    "mSecondary": "#4E2B33",
+    "mOnSecondary": "#D2738A",
+    "mTertiary": "#9D5667",
+    "mOnTertiary": "#000000",
+    "mError": "#000000",
+    "mOnError": "#D2738A",
+    "mSurface": "#D2738A",
+    "mOnSurface": "#000000",
+    "mSurfaceVariant": "#B76478",
+    "mOnSurfaceVariant": "#000000",
+    "mOutline": "#76404D",
+    "mShadow": "#4E2B33",
+    "mHover": "#9D5667",
+    "mOnHover": "#000000",
+    "terminal": {
+      "background": "#D2738A",
+      "foreground": "#000000",
+      "cursor": "#000000",
+      "cursorText": "#D2738A",
+      "selectionBg": "#B76478",
+      "selectionFg": "#000000",
+      "normal": {
+        "black": "#000000", "red": "#341C22", "green": "#4E2B33", "yellow": "#76404D",
+        "blue": "#271519", "magenta": "#4E2B33", "cyan": "#341C22", "white": "#B76478"
+      },
+      "bright": {
+        "black": "#271519", "red": "#341C22", "green": "#4E2B33", "yellow": "#76404D",
+        "blue": "#271519", "magenta": "#4E2B33", "cyan": "#341C22", "white": "#000000"
+      }
+    }
+  }
+}
